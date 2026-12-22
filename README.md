@@ -2,6 +2,10 @@
 
 Local web app: upload resumes, ask who fits, get a ranked shortlist, download those files as a zip. Each CV also gets a predicted job role from titles and skills.
 
+![Five sample resumes loaded, each with predicted job roles](docs/resume-library.png)
+
+*The bundled sample resumes after upload, with a predicted role for each. The people are fictional.*
+
 ## Docs
 
 | File | What it is |
